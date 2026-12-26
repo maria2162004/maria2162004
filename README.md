@@ -196,10 +196,9 @@ B.Sc. in Computer Science · October 2023 – Present
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=maria2162004&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
-
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=maria2162004&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" />
-
+<img height="165" src="https://github-readme-stats-six-kappa-ofk59q7ye7.vercel.app/api?username=maria2162004&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
+<img height="165" src="https://github-readme-stats-six-kappa-ofk59q7ye7.vercel.app/api/top-langs/?username=maria2162004&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" />
+<br/>
 <br/>
 
 <img src="https://streak-stats.demolab.com?user=maria2162004&theme=tokyonight&hide_border=true" />
