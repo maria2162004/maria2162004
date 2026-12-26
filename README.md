@@ -180,7 +180,7 @@ An end-to-end business analytics project exploring sales, products, customers, a
 
 **Cairo University**
 Faculty of Computers and Artificial Intelligence
-B.Sc. in Computer Science · October 2023 – Present
+B.Sc. in Operation Research and Decision Support · October 2023 – Present
 
 ---
 
